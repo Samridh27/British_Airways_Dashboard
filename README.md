@@ -18,6 +18,11 @@ This project is a data visualization dashboard built with Tableau that explores 
 ## Tools & Technologies
 Tableau Desktop: Used for all data cleaning, visualization, and dashboard creation.
 
+## Dashboard
+
+<img width="1396" height="787" alt="Screenshot 2025-09-13 at 3 00 46 PM" src="https://github.com/user-attachments/assets/481b41db-2743-499f-a168-bd2995f1e4a8" />
+
+
 ## How to Use
 
 - Clone this repository to your local machine.
